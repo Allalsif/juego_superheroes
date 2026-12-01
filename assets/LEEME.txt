@@ -1,0 +1,11 @@
+Pon aquí las imágenes (PNG, ideal con fondo transparente) con estos nombres exactos:
+
+spiderman.png
+batman.png
+wolverine.png
+hulk.png
+superman.png
+contenedor.png
+
+Si una imagen no está, el juego dibuja una figura de color en su lugar.
+El archivo blaze_face_short_range.tflite (modelo de MediaPipe) se descarga aquí solo la primera vez.
